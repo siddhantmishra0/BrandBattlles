@@ -1,0 +1,1 @@
+{"name":"brandbattles-backend-exercise","version":"1.0.0","private":true,"type":"module","scripts":{"start":"node src/server.ts","test":"node --test test/*.test.mjs","typecheck":"tsc --noEmit"},"dependencies":{"fastify":"5.12.8","pg":"8.23.1"},"devDependencies":{"@types/pg":"^8.15.0","@types/node":"^24.0.0","typescript":"~6.0.3"}}
