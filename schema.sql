@@ -9,7 +9,9 @@ CREATE TABLE redemption_receipts (
   voucher_id text NOT NULL REFERENCES vouchers(id),
   merchant_id text NOT NULL,
   operation_key text NOT NULL,
-  redeemed_at timestamptz NOT NULL
+  redeemed_at timestamptz NOT NULL,
+  unique (merchant_id, operation_key),
+  unique (voucher_id)
 );
 -- Synthetic fixtures. You may add DB constraints/indexes. Do not change fixture meaning.
 INSERT INTO vouchers (id, merchant_id, state, expires_at) VALUES
